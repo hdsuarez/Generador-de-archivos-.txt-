@@ -1,0 +1,1 @@
+mi primer archivo en bloc de notas generado por python
